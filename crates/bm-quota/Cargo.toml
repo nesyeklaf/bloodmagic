@@ -1,0 +1,19 @@
+[package]
+name = "bm-quota"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+bm-core = { path = "../bm-core" }
+bm-ingest = { path = "../bm-ingest" }
+bm-storage = { path = "../bm-storage" }
+chrono.workspace = true
+dirs.workspace = true
+hex.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+tokio.workspace = true
+tracing.workspace = true

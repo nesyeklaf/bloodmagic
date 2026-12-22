@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/accountsview.tsx","./src/components/analyticsview.tsx","./src/components/inspectorview.tsx","./src/components/overviewview.tsx","./src/components/roiview.tsx","./src/components/trendchart.tsx"],"version":"5.9.3"}
